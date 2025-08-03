@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+     <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <title>Quiz App</title>
+          <!-- Favicon -->
+          <link rel="shortcut icon" href="Images/quiz.png" type="image/x-icon">
+
+          <!-- Bootstrap CSS -->
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+          <!-- External CSS -->
+          <link rel="stylesheet" href="CSS/style.css">
+     </head>
+     <body class="bg-dark">
+          <div class="container-fluid">
+               <div class="row">
+                    <div class="col-sm-12 my-5 py-3">
+                         <div class="container-fluid d-1 bg-1 bg-light mx-auto my-5 rounded-5">
+                              <div class="row py-5 my-5">
+                                   <div class="col-sm-10 mx-auto py-5">
+                                        <div class="row">
+                                             <div class="col-sm-12">
+                                                  <h4 id="question">1. What is HTML?</h4>
+                                             </div>
+                                        </div>
+                                        <div class="row pt-3">
+                                             <div class="col-sm-12">
+                                                  <input type="radio" name="q" id="optionA" value="Hyper Text Markup Language">
+                                                  <label for="optionA">Hyper Text Markup Language</label>
+                                             </div>
+                                        </div>
+                                        <div class="row">
+                                             <div class="col-sm-12">
+                                                  <input type="radio" name="q" id="optionB" value="Hyper Transfer Language">
+                                                  <label for="optionB">Hyper Transfer Language</label>
+                                             </div>
+                                        </div>
+                                        <div class="row">
+                                             <div class="col-sm-12">
+                                                  <input type="radio" name="q" id="optionC" value="Hyper Test Markup Language">
+                                                  <label for="optionC">Hyper Test Markup Language</label>
+                                             </div>
+                                        </div>
+                                        <div class="row pb-3">
+                                             <div class="col-sm-12">  
+                                                  <input type="radio" name="q" id="optionD" value="none">
+                                                  <label for="optionD">None</label>
+                                             </div>
+                                        </div>
+                                        <div class="row py-5 my-5">
+                                             <div class="col-sm-6 ">
+                                                  <button class="btn btn-outline-secondary text-dark" onclick="pre()">Previous</button>
+                                             </div>
+                                             <div class="col-sm-6 text-end">
+                                                  <button class="btn btn-outline-secondary text-dark" onclick="nxt()">Next</button>
+                                             </div>
+                                        </div>
+
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+               </div>
+          </div>
+          <!-- Bootstrap JS -->
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+          <!-- External JS -->
+           <script src="JS/script.js"></script>
+     </body>
+</html>

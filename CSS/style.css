@@ -1,0 +1,10 @@
+.d-1{
+     height: 500px;
+     width: 600px;
+}
+.bg-1{
+     background-image: url("https://www.buzzfeed.com/static-assets/quizparty/_next/static/images/background-mobile-a7bdcf35e3c6c8344456d08862e339fb.png");
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+}
